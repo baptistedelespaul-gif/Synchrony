@@ -1,0 +1,6 @@
+services:
+  ailogisticsplatform:
+    image: ailogisticsplatform
+    build:
+      context: .
+      dockerfile: ./Dockerfile
