@@ -7,7 +7,7 @@ export default function Home() {
   const [companies, setCompanies] = useState([]);
 
   useEffect(() => {
-    fetch('[localhost](http://localhost:4000/companies)')
+    fetch('http://localhost:4000/companies')
       .then((res) => res.json())
       .then(setCompanies);
   }, []);
